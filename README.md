@@ -13,7 +13,7 @@ Logitech, Logi, Logi Bolt, and Logi Options+ are trademarks or registered tradem
 - Clipboard text, images, files and folders over authenticated peer connections, with transfer limits and a private local cache.
 - GTK settings and an optional Omarchy Shell bar widget in English and Simplified Chinese. Choose **More settings → Language**. The bar picks up the selection on its next refresh.
 
-Desktop screenshots will be added during dogfooding.
+![Flow settings with example Mac and Omarchy hosts arranged side by side and the left edge assigned to the Mac](docs/screenshots/settings.png)
 
 ## Requirements
 
@@ -74,6 +74,8 @@ systemctl --user enable --now omarchy-flow.service
 For the Arch package, provision using `/usr/bin/python3 /usr/lib/omarchy-flow/flow_daemon.py provision`, then run the same systemd commands. Enable Flow in Options+ and search for the other computer. Open **Omarchy Flow** in the application launcher to edit the layout, enable a peer or inspect connection status. Re-provision after changing Easy-Switch channels.
 
 ### Add the bar widget
+
+![Quick settings in the bar widget for Copy & Paste, Keyboard Link and Modifier Hold](docs/screenshots/panel.png)
 
 The user installer can register the widget with `--with-bar-widget`. For the Arch package, register it once:
 
