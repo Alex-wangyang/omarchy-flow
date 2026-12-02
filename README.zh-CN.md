@@ -10,7 +10,9 @@ Logitech、Logi、Logi Bolt 和 Logi Options+ 均为 Logitech Europe S.A. 和／
 
 - 支持 Hyprland 多显示器边缘切换、布局同步和按住修饰键切换。
 - 支持电脑发现、链接键盘，以及通过已认证连接共享文本、图片、文件和文件夹。
-- GTK 设置窗口和可选的 Omarchy Shell 状态栏组件均支持英文和简体中文。在「更多设置 → 语言」中切换，组件会在下次刷新时跟随。桌面截图将在实际试用期间补充。
+- GTK 设置窗口和可选的 Omarchy Shell 状态栏组件均支持英文和简体中文。在「更多设置 → 语言」中切换，组件会在下次刷新时跟随。
+
+![Flow 设置窗口中，示例主机 Mac 和 Omarchy 水平排列，鼠标可从左边缘切到 Mac](docs/screenshots/settings.png)
 
 目标平台为 x86_64 Omarchy（Arch Linux）、Hyprland/Wayland 和 Python 3.14。需要 USB ID 为 `046d:c548` 的 Logitech Bolt 接收器、已在两台电脑配对的 Flow 鼠标，以及 Mac 上的 Logi Options+。已观察到 MX Master 3S B 和 K865 联动切换。其他组合欢迎提交实测记录。纯蓝牙连接使用另一套后端，macOS 端涉及 `BleppBus`；当前 Linux 端通过 Bolt 访问设备。
 
@@ -69,6 +71,8 @@ systemctl --user enable --now omarchy-flow.service
 使用 Arch 软件包时，登记设备的命令为 `/usr/bin/python3 /usr/lib/omarchy-flow/flow_daemon.py provision`，随后执行相同的 systemd 命令。在 Options+ 启用 Flow 并搜索另一台电脑。通过应用启动器打开 **Omarchy Flow** 可以调整布局、启用对端和查看连接状态。更改 Easy-Switch 通道后需要重新登记。
 
 ### 状态栏组件
+
+![顶栏快捷设置显示复制和粘贴、链接键盘和越屏修饰键三个开关](docs/screenshots/panel.png)
 
 用户安装器可通过 `--with-bar-widget` 注册组件。Arch 软件包用户执行一次：
 
